@@ -1,0 +1,13 @@
+seaborn
+pandas
+numpy
+scikit-learn
+graphviz
+pydotplus
+six
+mlxtend
+keras
+tensorflow
+joblib
+feedparser
+streamlit
